@@ -1,6 +1,7 @@
 "use client"
 
 import React from "react"
+import Image from "next/image"
 import { cn } from "@/lib/utils"
 
 interface LogoProps extends React.HTMLAttributes<HTMLDivElement> {
@@ -16,9 +17,14 @@ export function Logo({ className, ...props }: LogoProps) {
       )}
       {...props}
     >
-      <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-primary to-accent text-white shadow-md">
-        <span className="text-lg leading-none">T</span>
-      </div>
+      <Image
+        src="/logo.png"
+        alt="Trilogicx Logo"
+        width={32}
+        height={32}
+        className="h-8 w-8 object-contain"
+        priority
+      />
       <span>Trilogicx</span>
     </div>
   )

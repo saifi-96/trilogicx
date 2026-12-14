@@ -40,9 +40,9 @@ export const metadata: Metadata = {
     siteName: "Trilogicx",
     images: [
       {
-        url: "/linkedin-logo.png",
-        width: 512,
-        height: 512,
+        url: "/logo.png",
+        width: 100,
+        height: 100,
         alt: "Trilogicx Logo",
       },
     ],
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Trilogicx | Innovating Digital Solutions",
     description: "Premier software development agency specializing in cutting-edge digital solutions, web apps, and AI integration.",
-    images: ["/linkedin-logo.png"],
+    images: ["/logo.png"],
     creator: "@trilogicx",
   },
   robots: {
@@ -73,7 +73,7 @@ const jsonLd = {
   name: "Trilogicx",
   alternateName: ["Trilogic", "Trilogics"],
   url: "https://trilogicx.com",
-  logo: "https://trilogicx.com/linkedin-logo.png",
+  logo: "https://trilogicx.com/logo.png",
   contactPoint: {
     "@type": "ContactPoint",
     telephone: "+92 311 9606735",
